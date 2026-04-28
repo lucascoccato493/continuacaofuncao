@@ -1,0 +1,24 @@
+
+git init
+git commit -m "Aula pratica funcao"
+git branch -M main
+git remote add origin https://github.com/lucascoccato493/continuacaofuncao.git
+git push -u origin main
+
+
+
+funcao com return
+funcao sem return
+funcao com parametro
+funcao sem parametro
+        funcao assincrona (2 Modulo)
+        funcao de seta () => {}
+           =>       () =>
+        Promise
+        Callback
+
+Dentro da funcao e escopo local.
+fora e escopo global.
+
+na funcao dividir nao e possivel dividir por zero
+entao sempre fazer if quando for fazer para causa tenha essa coisa
